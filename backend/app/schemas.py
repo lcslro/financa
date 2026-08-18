@@ -211,6 +211,13 @@ class InvestmentHistoryResponse(BaseModel):
     model_config = {"from_attributes": True}
 
 
+class InvestmentFlowPoint(BaseModel):
+    month: int
+    year: int
+    applied: float
+    redeemed: float
+
+
 class MonthlyHistoryPoint(BaseModel):
     month: int
     year: int
